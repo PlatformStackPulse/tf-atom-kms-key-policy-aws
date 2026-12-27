@@ -80,7 +80,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "kms_key_policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-kms-key-policy-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-kms-key-policy-aws.git?ref=v1.1.0"
 
   # tf-label identity (drives the module id and default tags)
   namespace = "eg"
